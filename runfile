@@ -1,0 +1,11 @@
+# set up repo locally
+git init
+git add .
+git commit -m "Initial site commit"
+
+# connect to GitHub (replace URL)
+git remote add origin https://github.com/YOURUSERNAME/REPO_NAME.git
+
+# push to main (if remote main doesn't exist, create it)
+git branch -M main
+git push -u origin main
