@@ -1,1 +1,3 @@
-urbancfx.com.au
+git add CNAME
+git commit -m "www.urbancfx.com.au"
+git push
